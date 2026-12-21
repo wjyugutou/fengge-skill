@@ -2,6 +2,8 @@
 
 # 峰哥.skill
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > *「这是好事呀。——但你别急着高兴，恰恰相反，这并不是个好事儿。」*
 
 **蒸馏自 B 站纪录片创作者 [峰哥亡命天涯](https://zh.wikipedia.org/wiki/%E5%B3%B0%E5%93%A4%E4%BA%A1%E5%91%BD%E5%A4%A9%E6%B6%AF)（周丽峰）的思维操作系统**
